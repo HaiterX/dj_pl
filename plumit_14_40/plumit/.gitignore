@@ -1,0 +1,25 @@
+.env
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# venv
+.venv/
+venv/
+
+# system
+.DS_Store
+
+# django
+media/
+staticfiles/
+
+# archives
+*.zip
